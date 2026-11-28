@@ -169,13 +169,6 @@ export const en = {
       videoNote: 'Plays from YouTube (privacy-enhanced mode) only after you click.',
       videoTitle: 'Stackproof AI demo video',
     },
-    quotesTitle: 'What business owners say',
-    quotesNote: 'Shared with permission.',
-    quotes: [
-      { text: 'Effective business operations require clear processes, organization, and the ability to identify opportunities for improvement. I appreciate the focus Stackproof AI brings to understanding business challenges and exploring how intelligent automation can make operations more efficient.', name: 'Ross Gerber', role: 'CEO & Founder, Gerber Kawasaki Wealth & Investment Management', sector: 'Wealth management' },
-      { text: 'In real estate, timely communication, organized leads, and consistent follow-up are essential. Improving these processes through intelligent automation can help agents spend less time managing administrative tasks and more time building relationships with clients.', name: 'Jaqueline Perez Carranza', role: 'Real Estate Agent', sector: 'Real estate' },
-      { text: 'As businesses grow, managing processes and staying organized becomes increasingly important. Stackproof AI is focused on finding practical ways to simplify workflows and use automation to make day-to-day operations more efficient.', name: 'Cisco Adler', role: 'CEO & Founder, Synqabl', sector: 'Business operations' },
-    ],
   },
   final: {
     label: 'Start here',

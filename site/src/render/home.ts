@@ -298,20 +298,6 @@ function proof(t: Locale): string {
       </div>
     </div>
 
-    <div class="quotes">
-      <div class="quotes-head"><h3 class="h3">${p.quotesTitle}</h3><p class="mono quotes-note">${p.quotesNote}</p></div>
-      <ul class="quote-grid" role="list">
-        ${p.quotes
-          .map(
-            (q) => `<li class="quote"><figure>
-  <blockquote><p>${q.text}</p></blockquote>
-  <figcaption><span class="q-initials mono" aria-hidden="true">${q.name.split(' ').map((w) => w[0]).join('').slice(0, 2)}</span><span><span class="q-name">${q.name}</span><span class="q-role">${q.role}</span></span></figcaption>
-  <p class="q-sector mono">${q.sector}</p>
-</figure></li>`,
-          )
-          .join('')}
-      </ul>
-    </div>
 
   </div>
 </section>`;

@@ -241,7 +241,6 @@ function how(wide: boolean): void {
 function proof(): void {
   if (!document.querySelector('.spec')) return;
   gsap.from(q('.spec-row'), { opacity: 0, y: 16, duration: 0.6, stagger: 0.08, scrollTrigger: { trigger: '.spec', start: 'top 96%', once: true } });
-  gsap.from(q('.quote'), { opacity: 0, y: 24, duration: 0.7, stagger: 0.12, scrollTrigger: { trigger: '.quote-grid', start: 'top 96%', once: true } });
 }
 
 /* ───────── Founder: photo wipes in, the lime corner brackets draw ───────── */
