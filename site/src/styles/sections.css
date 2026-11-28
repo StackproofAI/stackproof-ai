@@ -242,3 +242,4 @@ html.lenis, html.lenis body { height: auto; }
 @media (max-width: 30rem) { .cta-band-inner .btn { width: 100%; } }
 .nav-list a[aria-current="page"] { color: var(--sp-text); box-shadow: inset 0 -2px 0 var(--sp-lime); }
 main h1.h2 { font-size: var(--fs-h2); }
+.wrap.cta-band-inner { max-width: var(--wrap); width: calc(100% - 2 * var(--gutter)); padding: var(--s-6); }

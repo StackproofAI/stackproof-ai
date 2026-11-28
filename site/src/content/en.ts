@@ -56,6 +56,7 @@ export const en = {
       { href: '/', label: 'Home' },
       { href: '/how-it-works/', label: 'How it works' },
       { href: '/systems/', label: 'Systems' },
+      { href: '/services-pricing/', label: 'Services & Pricing' },
       { href: '/approach/', label: 'Approach' },
       { href: '/founder/', label: 'Founder' },
       { href: '/faq/', label: 'FAQ' },

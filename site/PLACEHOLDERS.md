@@ -45,3 +45,5 @@ Nothing in this list may go live until it's marked ✅.
 - [ ] **Mailing address** for section 15: line omitted until supplied
 - [ ] Check the policy against what the site actually does: the site has **no forms and sets no cookies**; YouTube loads only on click; Cloudflare Web Analytics is **not installed**. The policy describes forms and cookies generically ("may"), which is fine, but a lawyer may want it tightened
 - [ ] Lawyer review recommended
+- [ ] **Pricing page:** the Essential package lists **$299/month** management, but the Care plan is **$349/month**. Which is right?
+- [ ] **Pricing page:** authorise production deploy (currently on the preview site only)

@@ -58,7 +58,7 @@ export function header(t: Locale, current = '/'): string {
         <span class="nav-toggle-bars" aria-hidden="true"></span><span class="sr-only" data-nav-label>${t.a11y.menu}</span>
       </button>
       <ul class="nav-list" id="nav-list">
-        ${t.nav.items.map((i) => `<li><a href="${i.href}"${i.href === current ? ' aria-current="page"' : ''}>${i.label}</a></li>`).join('')}
+        ${t.nav.items.map((i) => `<li><a href="${i.href}"${i.href === current ? ' aria-current="page"' : ''}>${esc(i.label)}</a></li>`).join('')}
         <li class="nav-cta-item"><a class="btn btn-sm btn-primary" href="${SITE.calUrl}" target="_blank" rel="noopener noreferrer" data-cta="book">${t.nav.cta}<span class="sr-only"> ${t.a11y.newTab}</span></a></li>
       </ul>
     </nav>
@@ -77,6 +77,7 @@ export function footer(t: Locale): string {
     </div>
     <nav class="footer-nav" aria-label="${t.a11y.footerNav}">
       <ul>
+        ${t.nav.items.map((i) => `<li><a href="${i.href}">${esc(i.label)}</a></li>`).join('')}
         <li><a href="/privacy/">${t.footer.privacy}</a></li>
         <li><a href="mailto:${SITE.contactEmail}">${SITE.contactEmail}</a></li>
         <li>${ext(t, SITE.social.linkedin, 'LinkedIn')}</li>

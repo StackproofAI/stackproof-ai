@@ -39,6 +39,7 @@ export function initMotion(): void {
       how(wide);
       proof();
       founderReveal();
+      pricingReveal();
       finalSteps();
       return () => { lenis?.destroy(); lenisTick && gsap.ticker.remove(lenisTick); };
     },
@@ -251,6 +252,13 @@ function founderReveal(): void {
   tl.from(fig.querySelector('img'), { clipPath: 'inset(0 0 100% 0 round 20px)', duration: 1.1, ease: 'power3.inOut' }, 0)
     .from(q('.founder-frame path.g-lime', fig), { drawSVG: '0%', duration: 0.8 }, 0.6)
     .from(q('.founder-frame path.g-steel', fig), { opacity: 0, duration: 0.6 }, 0.6);
+}
+
+/* ───────── Services & Pricing: cards rise in as each group enters ───────── */
+function pricingReveal(): void {
+  for (const grid of q('.pr-grid, .pr-steps, .pr-extras')) {
+    gsap.from(grid.children, { opacity: 0, y: 18, duration: 0.55, stagger: 0.07, scrollTrigger: { trigger: grid, start: 'top 92%', once: true } });
+  }
 }
 
 /* ───────── Final CTA: the four steps light in sequence ───────── */

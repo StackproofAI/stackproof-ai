@@ -15,5 +15,5 @@ export function initNav(): void {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { set(false); btn.focus(); }
   });
-  matchMedia('(min-width: 52.01rem)').addEventListener('change', (m) => { if (m.matches) set(false); });
+  matchMedia('(min-width: 72.01rem)').addEventListener('change', (m) => { if (m.matches) set(false); });
 }

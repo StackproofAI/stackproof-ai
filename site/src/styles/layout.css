@@ -6,11 +6,11 @@
 .brand-word { font-weight: 700; letter-spacing: .08em; font-size: .9375rem; }
 .brand-ai { color: var(--sp-lime); }
 .nav-list { display: flex; align-items: center; gap: clamp(1rem, .5rem + 1.5vw, 2rem); list-style: none; margin: 0; padding: 0; }
-.nav-list a:not(.btn) { text-decoration: none; color: var(--sp-muted); font-size: .9375rem; padding: .5rem 0; }
+.nav-list a:not(.btn) { text-decoration: none; color: var(--sp-muted); font-size: .9375rem; padding: .5rem 0; white-space: nowrap; }
 .nav-list a:not(.btn):hover { color: var(--sp-text); }
 .nav-toggle { display: none; }
 
-@media (max-width: 52rem) {
+@media (max-width: 72rem) {
   .nav-list { flex-wrap: wrap; gap: .25rem 1rem; }
   .js .nav-toggle { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--sp-hair-strong);
     border-radius: var(--radius); background: transparent; cursor: pointer; }
