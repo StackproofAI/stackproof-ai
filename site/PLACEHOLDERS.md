@@ -15,7 +15,7 @@ Nothing in this list may go live until it's marked ✅.
 - [x] 2 extra FAQs added (A-1 time zones, A-2 what if it breaks), approved 2026-11-19. Confirm the A-2 monitoring/alerting claim holds for client builds
 
 ## Contact, legal, links
-- [x] Public contact email: soulectiv3@gmail.com (George, 2026-11-19)
+- [x] Public contact email: stackproofai@outlook.com (George, 2026-11-19)
 - [x] Lead-notification email: not needed (no form, D-21)
 - [ ] Legal entity and address: George did not tick "show Soulectiv3 LLC, Malibu CA". A privacy policy still needs the data controller's legal name and an address; **needs confirmation**
 - [ ] Impressum required? (lawyer)

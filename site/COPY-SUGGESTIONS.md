@@ -36,7 +36,7 @@ These are the critic's trust and content findings that I can't fix without you. 
 
 | # | Finding | Suggested fix | Needs from you |
 |---|---|---|---|
-| K-1 | **Gmail contact address** (`soulectiv3@gmail.com`) is the biggest credibility hit for a buyer handing over workflow details. | Use an address on a company domain, e.g. `george@<domain>`. Needs a domain, which would also unlock lead emails. | Decide whether to get a domain now |
+| K-1 | **Gmail contact address** (`stackproofai@outlook.com`) is the biggest credibility hit for a buyer handing over workflow details. | Use an address on a company domain, e.g. `george@<domain>`. Needs a domain, which would also unlock lead emails. | Decide whether to get a domain now |
 | K-2 | Testimonials praise intentions, not results. | Ask each person for one line on what changed, *only if real*. Otherwise keep as is. | Optional |
 | K-3 | No founder presence beyond one line. | Founder block: photo, 2-line background, location (UTC+8 is fine; written-first explains it). | Photo + 2 lines |
 | K-4 | No turnaround next to the submit button. | "Written summary within N business days." | The number N |

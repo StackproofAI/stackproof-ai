@@ -89,7 +89,7 @@ With the Cloudflare Vite plugin, `assets.directory` comes from the Vite client b
 | "PROMPT OR PERISH" book (Gumroad) | **Keep, but demote**: a compact block below the FAQ, or a footer link. | Next to the CTA it competes with the free assessment (a second, paid offer). |
 | LinkedIn, Instagram, GitHub | Footer | GitHub is a docs repo, so it's useful only to technical buyers; footer only. |
 | Phone +1 (424) 434-8474 (repo version) | **Drop** unless you want it. | You're in UTC+8 and the brief says "don't promise live response". A US number invites calls you can't take. See Q7. |
-| Contact `soulectiv3@gmail.com` | Ask | A Gmail address on the parent LLC name looks less credible than `hello@<domain>`. See Q3. |
+| Contact `stackproofai@outlook.com` | Ask | A Gmail address on the parent LLC name looks less credible than `hello@<domain>`. See Q3. |
 | "trade name of Soulectiv3 LLC · Malibu, California" | Keep **if** accurate. | Needed for legal and privacy pages. See Q4. |
 
 ---
@@ -131,7 +131,7 @@ All three keep the CTA **"Get Your Free Automation Assessment"** and the seconda
 |---|---|---|
 | Q1 | S1 + S2 status today: "live in our own operation" (as in your brief) or "in core development" (as in your repo)? Exact wording you approve? | Proof section, constellation labels |
 | Q2 | Pick positioning **A, B or C** (or mix). | Hero, meta |
-| Q3 | Contact email for the site and footer (currently `soulectiv3@gmail.com`)? Lead-notification email (can be the same)? | Footer, error state, email binding |
+| Q3 | Contact email for the site and footer (currently `stackproofai@outlook.com`)? Lead-notification email (can be the same)? | Footer, error state, email binding |
 | Q4 | Legal entity and address to publish: is "Soulectiv3 LLC, Malibu, California" correct? Do you want an Impressum (for German buyers it's often expected even if not strictly required for a US LLC; this needs a lawyer's view)? | Privacy page, footer, JSON-LD |
 | Q5 | Each testimonial (Ross Gerber, Jaqueline PerezCarranza, Cisco Adler): real, and **written permission** to publish name, title and company? | Proof section |
 | Q6 | Cal.com link `cal.com/sean-fields-qf4rle/20-min`: is this your calendar? If not, the correct link. | Thank-you screen, secondary CTA |
