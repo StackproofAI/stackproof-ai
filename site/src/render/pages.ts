@@ -1,32 +1,19 @@
 import { SITE, type Locale } from '../content/en.ts';
+import { PRIVACY } from '../content/privacy.ts';
 import { axis, dotRun, goldenSpiral, hexNode, orbit, rays, regMark, svg, terminal } from '../geometry/primitives.ts';
 import { esc, head, page } from './layout.ts';
 import { markSvg, MARK } from './mark.ts';
 
-/* ───────────── Privacy (DRAFT — lawyer review required) ───────────── */
-/** Privacy copy is legal text and stays here as one block so a lawyer can review it in one place.
- *  Every [PLACEHOLDER]/[REVIEW] marker is listed in PLACEHOLDERS.md. */
-const PRIVACY_SECTIONS: Array<[string, string]> = [
-  ['Who is responsible', `<p>This website is operated by Stackproof AI. <mark>[PLACEHOLDER: full legal name of the entity, postal address, and whether an EU/UK representative is required (lawyer)]</mark></p><p>Contact for privacy questions: <a href="mailto:${SITE.contactEmail}">${SITE.contactEmail}</a>.</p>`],
-  ['What this website collects', `<p>This website has no forms and sets no cookies. It does not ask you for personal information.</p>`],
-  ['Booking an assessment call (Cal.com)', `<p>When you choose to book a call, you leave this website for Cal.com, which handles the booking under its own privacy policy. We receive the details you enter there (such as your name, email address and any notes) and use them only to hold the call, prepare your written summary and follow up about it. <mark>[REVIEW: legal basis under GDPR and retention period for booking details (lawyer)]</mark></p>`],
-  ['If you email us', `<p>If you email us, we use your message and address only to reply and to prepare any assessment you ask for. <mark>[REVIEW: retention period (lawyer)]</mark></p>`],
-  ['Website analytics', `<p>We use Cloudflare Web Analytics to count visits. It does not use cookies and does not track you across sites. <mark>[REVIEW (lawyer)]</mark></p>`],
-  ['Demo video (YouTube)', `<p>The demo video is not loaded until you click it. When you do, it plays from YouTube in privacy-enhanced mode (youtube-nocookie.com), and Google processes data under its own privacy policy.</p>`],
-  ['Hosting', `<p>This website is served by Cloudflare. Like any web server, Cloudflare processes technical data such as your IP address to deliver the page and protect it against abuse. <mark>[REVIEW: Cloudflare data processing terms and EU/UK transfer mechanism (lawyer)]</mark></p>`],
-  ['Your rights', `<p>Depending on where you live, you may have the right to access, correct, delete or export your personal data, to object to or restrict its processing, and to withdraw consent at any time. Residents of the EU/EEA and UK may also complain to their local data protection authority. California residents have rights under the CCPA/CPRA, including the right to know, delete and correct personal information. We do not sell or share personal information. <mark>[REVIEW: complete GDPR and CCPA/CPRA disclosures (lawyer)]</mark></p><p>To use any of these rights, email <a href="mailto:${SITE.contactEmail}">${SITE.contactEmail}</a>.</p>`],
-  ['Changes', `<p>We will update this page if our practices change. The date at the top shows the latest version.</p>`],
-];
-
+/* ───────────── Privacy Policy (George's text, src/content/privacy.ts) ───────────── */
 export function renderPrivacy(t: Locale): string {
-  const h = head(t, { title: t.meta.privacyTitle, description: t.meta.privacyDescription, path: '/privacy/', noindex: true });
+  const h = head(t, { title: t.meta.privacyTitle, description: t.meta.privacyDescription, path: '/privacy/' });
   const body = `<section class="section legal" aria-labelledby="legal-title">
   <div class="wrap legal-wrap">
     <p class="label mono">${t.privacy.label}</p>
-    <h1 id="legal-title" class="h2">${t.privacy.title}</h1>
-    <p class="draft-banner mono" role="note">${t.privacy.draftBanner}</p>
-    <p class="mono legal-updated">${t.privacy.updated}</p>
-    ${PRIVACY_SECTIONS.map(([hh, b]) => `<h2 class="h3">${hh}</h2>${b}`).join('\n')}
+    <h1 id="legal-title" class="h2">${PRIVACY.title}</h1>
+    <p class="mono legal-company">${PRIVACY.company}</p>
+    <p class="mono legal-updated">${PRIVACY.effective}<br>${PRIVACY.updated}</p>
+    ${PRIVACY.sections.map(([hh, b]) => `<h2 class="h3">${hh}</h2>${b}`).join('\n')}
   </div>
 </section>`;
   return page(t, h, body, { current: '', bodyClass: 'legal-page' });

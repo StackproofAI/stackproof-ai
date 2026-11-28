@@ -31,7 +31,7 @@ export const en = {
     description:
       'Stackproof AI helps small and mid-sized businesses in the US and Europe find and automate repetitive work. Book a free 20-minute Automation Opportunity Assessment and get a written summary of your top opportunities.',
     privacyTitle: 'Privacy Policy | Stackproof AI',
-    privacyDescription: 'How Stackproof AI collects, uses and stores information submitted through this website.',
+    privacyDescription: 'How Stackproof AI collects, uses, discloses, stores and protects personal information.',
     notFoundTitle: 'Page not found | Stackproof AI',
     styleguideTitle: 'Styleguide | Stackproof AI',
     pages: {
@@ -268,8 +268,6 @@ export const en = {
   privacy: {
     label: 'Legal',
     title: 'Privacy Policy',
-    draftBanner: 'DRAFT: not legal advice. This text must be reviewed by a lawyer and approved by Stackproof AI before launch.',
-    updated: 'Last updated: [PLACEHOLDER: date of approval]',
   },
 } as const;
 

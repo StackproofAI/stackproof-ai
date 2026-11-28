@@ -41,3 +41,7 @@ Nothing in this list may go live until it's marked ✅.
 - [x] Founder section added (George's copy and photo, 2026-11-27). Headings set in sentence case to match the site; the founder is also listed in the Organization JSON-LD
 - [x] Public contact email changed to stackproofai@outlook.com (George, 2026-11-27)
 - [x] Testimonials removed from the site (George, 2026-11-28)
+- [x] Privacy Policy published (George's text, 2026-11-28; effective Nov 29, 2026). Privacy email set to stackproofai@outlook.com.
+- [ ] **Mailing address** for section 15: line omitted until supplied
+- [ ] Check the policy against what the site actually does: the site has **no forms and sets no cookies**; YouTube loads only on click; Cloudflare Web Analytics is **not installed**. The policy describes forms and cookies generically ("may"), which is fine, but a lawyer may want it tightened
+- [ ] Lawyer review recommended

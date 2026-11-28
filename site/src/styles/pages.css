@@ -27,3 +27,11 @@
 .prim { display: grid; gap: var(--s-4); }
 .prim-svg { width: 100%; height: auto; aspect-ratio: 1; }
 .prim figcaption { display: grid; gap: var(--s-1); } .prim figcaption span { color: var(--sp-muted); font-size: var(--fs-sm); }
+
+.legal-wrap ul, .legal-wrap ol { color: var(--sp-muted); margin: var(--s-3) 0 0; padding-left: 1.4rem; display: grid; gap: .35rem; }
+.legal-wrap li::marker { color: var(--sp-lime); }
+.legal-h3 { font-size: 1.0625rem; font-weight: 600; margin-top: var(--s-5); color: var(--sp-text); }
+.legal-company { margin-top: var(--s-3); letter-spacing: .12em; color: var(--sp-text); }
+.legal-contact { display: grid; gap: .4rem; margin-top: var(--s-3); color: var(--sp-muted); }
+.legal-contact > div { display: grid; grid-template-columns: 9rem 1fr; gap: var(--s-3); }
+.legal-contact dt { color: var(--sp-text); font-weight: 500; }
