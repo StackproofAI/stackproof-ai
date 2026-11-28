@@ -51,3 +51,4 @@
 .pr-final-ctas { display: flex; flex-wrap: wrap; gap: var(--s-3); }
 @media (max-width: 30rem) { .pr-final-ctas .btn { width: 100%; } }
 .pr-pkg .pr-list { align-content: start; }
+.pr-monthly a { color: var(--sp-lime); text-decoration: underline; text-underline-offset: .2em; }

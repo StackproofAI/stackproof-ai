@@ -45,5 +45,5 @@ Nothing in this list may go live until it's marked ✅.
 - [ ] **Mailing address** for section 15: line omitted until supplied
 - [ ] Check the policy against what the site actually does: the site has **no forms and sets no cookies**; YouTube loads only on click; Cloudflare Web Analytics is **not installed**. The policy describes forms and cookies generically ("may"), which is fine, but a lawyer may want it tightened
 - [ ] Lawyer review recommended
-- [ ] **Pricing page:** the Essential package lists **$299/month** management, but the Care plan is **$349/month**. Which is right?
+- [x] Essential monthly management aligned to the Care plan: **$349/month** (George, 2026-11-28). Each package card now names its matching plan
 - [x] Pricing page deployed to production (George authorised, 2026-11-28; live version fb77db5f)

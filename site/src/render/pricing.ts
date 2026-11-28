@@ -49,7 +49,7 @@ function packages(t: Locale): string {
         <p class="pr-for">${k.forWho}</p>
         <p class="pr-sub mono">${P.packages.includes}</p>
         ${list(k.includes)}
-        <p class="pr-monthly"><span class="mono">${'monthlyLabel' in k ? k.monthlyLabel : P.packages.monthly}</span><strong>${k.monthly}</strong></p>
+        <p class="pr-monthly"><span class="mono">${'monthlyLabel' in k ? k.monthlyLabel : P.packages.monthly} · <a href="#management">${k.plan}</a></span><strong>${k.monthly}</strong></p>
         ${calBtn(t, k.featured ? 'btn btn-primary pr-pkg-cta' : 'btn btn-ghost pr-pkg-cta', k.cta)}
       </li>`).join('')}
     </ul>

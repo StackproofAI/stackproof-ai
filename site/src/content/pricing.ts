@@ -1,7 +1,7 @@
 /**
  * Services & Pricing page — content supplied by George (2026-11-28 brief), published as written.
  * Headings use sentence case to match the site; package and plan names stay as given.
- * Note for George: the Essential package lists $299/month management while the Care plan is $349/month (shown as supplied).
+ * Essential's monthly management aligned to the Care plan ($349; was $299 in the brief), approved by George 2026-11-28.
  */
 export const PRICING = {
   meta: {
@@ -40,25 +40,25 @@ export const PRICING = {
         name: 'Essential Automation', price: '$1,497', priceNote: 'one-time implementation',
         forWho: 'For small businesses beginning their automation journey.',
         includes: ['Workflow discovery.', 'One primary automation system.', 'Up to three standard integrations.', 'Basic AI-assisted processing.', 'Error notifications.', 'Execution logging.', 'Testing and deployment.', 'Documentation and handover.', '14-day post-launch defect support.'],
-        monthly: '$299/month', cta: 'Get Started', featured: false,
+        monthly: '$349/month', plan: 'Care plan', cta: 'Get Started', featured: false,
       },
       {
         name: 'Growth Automation', price: '$4,497', priceNote: 'one-time implementation',
         forWho: 'For growing businesses that need connected systems and improved operational efficiency.',
         includes: ['Business workflow assessment.', 'Up to five connected workflows.', 'CRM integration and synchronization.', 'Lead qualification and routing.', 'Follow-up preparation.', 'Human approval controls.', 'AI-assisted operations.', 'Error monitoring and reporting.', 'Team training.', 'Documentation.', '30-day post-launch defect support.'],
-        monthly: '$899/month', cta: 'Build My Automation System', featured: true,
+        monthly: '$899/month', plan: 'Growth Care plan', cta: 'Build My Automation System', featured: true,
       },
       {
         name: 'Scale Operations', price: '$9,997', pricePrefix: 'Starting at', priceNote: 'implementation',
         forWho: 'For established businesses requiring more advanced automation infrastructure.',
         includes: ['Multi-department workflow assessment.', 'Eight or more connected workflows, subject to scope.', 'Advanced CRM and database integration.', 'Multiple AI agents where appropriate.', 'Cross-department automation.', 'Permission and approval controls.', 'Monitoring and reporting.', 'Staff onboarding.', 'Recovery planning.', 'Documentation.', '60-day post-launch defect support.'],
-        monthly: 'Starting at $1,999/month', cta: 'Discuss My Project', featured: false,
+        monthly: 'Starting at $1,999/month', plan: 'Operations Partner plan', cta: 'Discuss My Project', featured: false,
       },
       {
         name: 'Operations Transformation', price: '$15,000–$35,000+', priceNote: 'implementation',
         forWho: 'For mid-market companies seeking broader operational transformation.',
         includes: ['Comprehensive operational discovery.', 'Custom multi-workflow architecture.', 'CRM and database integrations.', 'Multiple AI-assisted processes.', 'Cross-department orchestration.', 'Role-based access controls.', 'Approval architecture.', 'Monitoring and error recovery.', 'Operational reporting.', 'Staff training.', 'Documentation.', 'Deployment and acceptance testing.', '60-day post-launch defect support.'],
-        monthly: '$2,500–$5,000/month, depending on scope', monthlyLabel: 'Monthly managed operations', cta: 'Request a Custom Proposal', featured: false,
+        monthly: '$2,500–$5,000/month, depending on scope', monthlyLabel: 'Monthly managed operations', plan: 'Managed Operations plan', cta: 'Request a Custom Proposal', featured: false,
       },
     ],
   },
